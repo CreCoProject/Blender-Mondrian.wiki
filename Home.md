@@ -23,3 +23,8 @@ Its a Building out of Cubes.
 This is a little Model which correlates primary Colors
 and Basic Shapes. The Idea is based on a old Study
 explored at the famous Bauhaus.
+
+[[ Surrounding Blender Model Version1 ]]
+This is a little Choreography Experiment in Blender.
+Blender is my lovely Software to make 3D Choreographs
+with abstract primary Shapes.
