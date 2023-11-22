@@ -8,3 +8,8 @@ In this Step of the Experiment. I would firstly
 Experiment with the Idea of Wire-Frame Shapes.
 Here I played with primitive Forms and a free
 Coloring.
+
+[[ WireFramePlay with Cones Blender Model Version1 ]]
+In the above Experiment I would do it with a little Cube
+In this Experiment I Choose a Cone to choreograph a little
+abstract dance with the Wire Frame.
