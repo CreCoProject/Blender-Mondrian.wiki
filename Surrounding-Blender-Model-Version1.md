@@ -56,12 +56,54 @@ https://www.welt.de/print-wams/article114724/Perfektion-unerwuenscht.html
 https://www.waz.de/staedte/essen/wiesemann-gegen-nazis-und-selbsternannte-gutmenschen-id11488068.html
 https://www.waz.de/staedte/essen/buergerwehr-gruendung-unperfekthaus-schliesst-am-freitag-id11486527.html
 
-Linux as Open Source
-Open Source for Artist
-Artists
-Blender for Engineers
-Blender as Open Source
-Open Source CAD
-Open Source for Enginers
+## Linux as Open Source
+https://www.redhat.com/en/topics/open-source/what-is-open-source
+https://ubuntu.com/
+https://www.codemotion.com/magazine/dev-life/linux-the-open-source-revolution-and-its-impact-on-the-lives-of-developers/
+https://www.linuxfoundation.org/resources/open-source-guides/creating-an-open-source-program
+https://www.computerwoche.de/k/linux-und-open-source,3472
+
+## Open Source for Artist
+https://opensource.com/article/16/12/yearbook-top-open-source-creative-tools-2016
+https://opensource.com/tags/art-and-design
+https://artres.xyz/post/fantastic-free-and-open-source-software-programs/
+https://artlistr.com/11-free-open-source-software-artists/
+https://doncorgi.com/blog/free-open-source-drawing-software/
+
+## Artists
+https://www.merriam-webster.com/dictionary/artist
+https://en.wikipedia.org/wiki/Artist
+https://www.bbc.co.uk/programmes/p00548cd
+https://www.ecwid.com/blog/what-is-an-artist.html
+https://human.libretexts.org/Bookshelves/Art/Book%3A_Introduction_to_Art_-_Design_Context_and_Meaning_(Sachant_et_al.)/01%3A_What_is_Art/1.03%3A_Who_is_Considered_an_Artist_What_Does_it_Mean_to_be_an_Artist
+
+## Blender for Engineers
+https://blender.stackexchange.com/questions/53293/is-blender-actually-useable-for-engineering
+http://www.toplab.at/blender_en.html
+https://www.youtube.com/watch?v=AD_jyBN09jA
+https://www.youtube.com/watch?v=lckkCNwuxpY
+https://www.reddit.com/r/engineering/comments/pls7rm/does_anybody_use_blender_for_their_designs/
+
+## Blender as Open Source
+https://opensource.com/tags/blender
+https://medium.com/@stackfoss/the-blender-story-an-epic-tale-of-open-source-creativity-c144a776d930
+https://www.epidemicsound.com/blog/blender-software/
+https://medium.com/@sophialy/blender-the-ultimate-open-source-3d-software-a3246711eac6
+https://en.wikipedia.org/wiki/Blender_(software)
+
+## Open Source CAD
+https://www.freecad.org/
+https://www.sculpteo.com/en/3d-learning-hub/3d-printing-software/best-open-source-cad-software/
+https://all3dp.com/2/best-open-source-cad-software/
+https://opensource.com/alternatives/autocad
+https://librecad.org/
+
+## Open Source for Engineers
+https://www.openengr.com/software/
+https://engineering.fb.com/category/open-source/
+https://pec.ac.in/cc/open-source-softwares
+https://opensource.com/article/20/9/open-source-story
+https://www.bosch.com/stories/bringing-open-source-to-mechanical-engineering/
+
 Alternatives for Blender
 Blender in Education
