@@ -28,3 +28,8 @@ explored at the famous Bauhaus.
 This is a little Choreography Experiment in Blender.
 Blender is my lovely Software to make 3D Choreographs
 with abstract primary Shapes.
+
+[[ The Musical Essay Rhythm Blender Model Version1 ]]
+This is one of the first Experiment to Present Musical
+Topics in the Medium of Space Art. In this Experiment
+I have played with Rhythms of 2 and 3 Points
