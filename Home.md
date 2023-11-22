@@ -18,3 +18,8 @@ abstract dance with the Wire Frame.
 This was a Experiment in which I Choose to make a Model in
 the Style of the Paintings Mondrian would become famous.
 Its a Building out of Cubes.
+
+[[ Bauhaus Color Objects Blender Model Version1 ]]
+This is a little Model which correlates primary Colors
+and Basic Shapes. The Idea is based on a old Study
+explored at the famous Bauhaus.
