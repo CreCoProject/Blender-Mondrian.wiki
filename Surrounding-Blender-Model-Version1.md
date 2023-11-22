@@ -14,12 +14,48 @@ not for the Engineers. So when you
 look for a Software to create 3D Art
 my advertising is to Blender.
 
-Blender
-Blender for Artists
-Blender versus CAD
-Linux 
-Open Source
-Unperfekthaus
+## Blender
+https://www.blender.org/about/
+https://en.wikipedia.org/wiki/Blender_(software)
+https://all3dp.com/2/what-is-blender-software-simply-explained/
+https://www.epidemicsound.com/blog/blender-software/
+https://www.youtube.com/watch?v=psSafa4N_ug
+
+## Blender for Artists
+https://blenderartists.org/
+https://www.blender.org/features/story-artist/
+https://www.youtube.com/c/BlenderArt
+https://www.youtube.com/watch?v=9h8JwDrz-vU
+https://www.youtube.com/watch?v=Msz2G8wwXwc
+
+## Blender versus CAD
+https://www.reddit.com/r/cad/comments/m3i2jc/cad_vs_3d_modelling_what_the_difference/
+https://www.indovance.com/knowledge-center/compare-autocad-vs-blender-which-is-the-best-modeling-software/
+https://www.quora.com/Should-I-learn-AutoCAD-or-Blender-for-3D-modeling
+https://artisticrender.com/is-blender-a-cad-software/
+https://m.youtube.com/watch?v=dXtkhxZ5cgc
+
+## Linux
+https://www.linux.org/
+https://en.wikipedia.org/wiki/Linux
+https://curlie.org/Computers/Software/Operating_Systems/Linux
+https://web.archive.org/web/20100211130125/http://www.makelinux.net/system/new
+https://www.kernel.org/
+
+## Open Source
+https://opensource.org/
+https://en.wikipedia.org/wiki/Open_source
+https://opensource.com/resources/what-open-source
+https://opensource.com/
+https://www.redhat.com/en/topics/open-source/what-is-open-source
+
+## Unperfekthaus
+https://www.google.com/aclk?sa=l&ai=DChcSEwj27JaK6NeCAxXgimgJHY4vDz8YABADGgJ3Zg&gclid=EAIaIQobChMI9uyWiujXggMV4IpoCR2OLw8_EAAYASAAEgLBDPD_BwE&sig=AOD64_2Ly1VmCWI4Nitz33jM-IfQ7O_S6w&adurl=http://www.uph.de/&q=&nb=0&rurl=https%3A%2F%2Fsuche.web.de%2Fweb%2Fresult%3Fq%3DOpen%2BSource%26origin%3DHP%26comp%3Dweb_serp_sf%26p%3Dwebde&nm=3&nx=16&ny=6&is=632x961
+https://de.wikipedia.org/wiki/Unperfekthaus
+https://www.welt.de/print-wams/article114724/Perfektion-unerwuenscht.html
+https://www.waz.de/staedte/essen/wiesemann-gegen-nazis-und-selbsternannte-gutmenschen-id11488068.html
+https://www.waz.de/staedte/essen/buergerwehr-gruendung-unperfekthaus-schliesst-am-freitag-id11486527.html
+
 Linux as Open Source
 Open Source for Artist
 Artists
