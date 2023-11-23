@@ -33,3 +33,8 @@ with abstract primary Shapes.
 This is one of the first Experiment to Present Musical
 Topics in the Medium of Space Art. In this Experiment
 I have played with Rhythms of 2 and 3 Points
+
+[[ Mondrian Blender Model 2 Version2 ]]
+Another Play with the Idea of a Mondrian Painting in
+3D. Here I used a style of the late works of Piet
+Mondrian, but not only with Cubes.
