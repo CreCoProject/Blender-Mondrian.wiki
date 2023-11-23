@@ -38,3 +38,8 @@ I have played with Rhythms of 2 and 3 Points
 Another Play with the Idea of a Mondrian Painting in
 3D. Here I used a style of the late works of Piet
 Mondrian, but not only with Cubes.
+
+[[ Bodies Wireframe Blender Model Version1 ]]
+Here I play a little bit more with the Wire-Frame
+Effect. I used different Bodies which I choreograph
+in a little Dance with here Wire-Frames.
