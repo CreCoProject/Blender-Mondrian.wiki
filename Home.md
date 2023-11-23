@@ -55,3 +55,8 @@ This is a Second Experiment with Color and Shape Chords.
 In the first Example I used essay Wire-Frames of 
 simple primary Meshes. Here I get a little bit
 complicator
+
+[[ Form Contrast Second Blender Model Version1 ]]
+This was a Contrast Study. Contrasts are in Dance
+and Art a important Factor. In this Model I have
+used a blue Ball and a Read Cone.
