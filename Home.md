@@ -49,3 +49,9 @@ In this little Experiment I try to make Chords in
 Colors and Shapes. To better understanding this
 Chords I advertise to read Kandinskys Point to Line
 to Plane.
+
+[[ Color Chords Figure Second Blender Model Version1 ]]
+This is a Second Experiment with Color and Shape Chords.
+In the first Example I used essay Wire-Frames of 
+simple primary Meshes. Here I get a little bit
+complicator
