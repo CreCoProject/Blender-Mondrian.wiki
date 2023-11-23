@@ -43,3 +43,9 @@ Mondrian, but not only with Cubes.
 Here I play a little bit more with the Wire-Frame
 Effect. I used different Bodies which I choreograph
 in a little Dance with here Wire-Frames.
+
+[[ Color Chords Figure Blender Model Version1 ]]
+In this little Experiment I try to make Chords in
+Colors and Shapes. To better understanding this
+Chords I advertise to read Kandinskys Point to Line
+to Plane.
