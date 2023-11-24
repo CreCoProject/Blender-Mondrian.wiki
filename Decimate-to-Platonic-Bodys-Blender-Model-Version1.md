@@ -84,8 +84,46 @@ https://link.springer.com/chapter/10.1007/978-3-319-62597-3_18
 https://www.khanacademy.org/math/basic-geo
 https://www.khanacademy.org/math/geometry
 
-Education
-Sphere
-Tetrahedron
-Color
-Shape
+## Education
+https://en.wikipedia.org/wiki/Education
+https://curlie.org/Reference/Education/
+https://www.unesco.org/en/education
+https://www.britannica.com/topic/education
+https://www.worldvision.ca/stories/education/why-is-education-importan## t
+
+## Sphere
+https://en.wikipedia.org/wiki/Sphere
+https://en.wikibooks.org/wiki/Mathematica/Uniform_Spherical_Distribution
+http://mathschallenge.net/index.php?section=faq&ref=geometry/surface_sphere
+https://www.mathsisfun.com/geometry/sphere.html
+https://www.splashlearn.com/math-vocabulary/geometry/sphere
+
+## Tetrahedron
+https://en.wikipedia.org/wiki/Tetrahedron
+https://mathworld.wolfram.com/Tetrahedron.html
+http://www.korthalsaltes.com/model.php?name_en=tetrahedron
+http://mathforum.org/pcmi/hstp/resources/dodeca/paper.html
+https://www.cuemath.com/geometry/tetrahedron/
+
+## Color
+https://en.wikipedia.org/wiki/Color
+https://www.britannica.com/science/color
+https://blog.colornavigator.net/what-is-color
+https://www2.vobs.at/ball-online/topics/colours/Project_colours.htm
+https://www.youtube.com/watch?v=UZ5UGnU7oOI
+
+## Shape
+https://en.wikipedia.org/wiki/Shape
+https://www.splashlearn.com/math-vocabulary/geometry/shape
+https://www.cuemath.com/geometry/shapes/
+https://simple.wikipedia.org/wiki/Shape
+https://www.dictionary.com/browse/shape
+
+
+
+
+
+
+
+
+
