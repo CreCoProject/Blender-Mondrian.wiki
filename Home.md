@@ -60,3 +60,8 @@ complicator
 This was a Contrast Study. Contrasts are in Dance
 and Art a important Factor. In this Model I have
 used a blue Ball and a Read Cone.
+
+[[ Decimate to Platonic Bodys Blender Model Version1 ]]
+This was a little Experiment with the Decimate Modifier
+in Blender. It was to a Play with the Platonic Bodies
+and there Blending into another even by the Decimator. 
