@@ -64,4 +64,10 @@ used a blue Ball and a Read Cone.
 [[ Decimate to Platonic Bodys Blender Model Version1 ]]
 This was a little Experiment with the Decimate Modifier
 in Blender. It was to a Play with the Platonic Bodies
-and there Blending into another even by the Decimator. 
+and there Blending into another even by the Decimator.
+
+[[ Spider Blender Model Version 1 ]]
+In this little Model I have played with recursive
+Wire-Frame Modifiers. In his Example I been Inspired by the
+Theory of Wassily Kandinskys Point to Line to
+Plane and here about the Theory of Lines
